@@ -6,6 +6,10 @@
 
 ---
 
+**NUSANTARA** adalah gim simulasi tata kelola pemerintahan dan strategi berbasis data nyata Indonesia (*offline-first*). Pemain berperan sebagai **Presiden Nara Adinata** (tokoh fiktif) yang memimpin Indonesia selama satu masa bakti lima tahun (20 kuartal) di tengah tantangan bencana, ketahanan pangan, ekonomi, lingkungan, dan keragaman budaya.
+
+Peta dan kondisi awal memodelkan **38 provinsi dan 514 kabupaten/kota Indonesia secara individual**, lengkap dengan **50 studi kasus nyata** yang diadaptasi dari peristiwa faktual serta kearifan lokal Nusantara seperti *Subak*, *Sasi*, *Awig-awig*, dan *Panglima Laot*.
+
 ## Daftar Isi
 
 1. [Rilis Terbaru & Tautan Unduhan (v1.0.2)](#rilis-terbaru--tautan-unduhan-v102)
@@ -21,6 +25,9 @@
 11. [Pernyataan Penggunaan AI (Ketentuan IT-CAS 2026)](#pernyataan-penggunaan-ai-ketentuan-it-cas-2026)
 
 ---
+
+> **Alur Permainan Inti:**
+> `Amati Peta & Data` → `Pahami Kasus` → `Tetapkan Keputusan` → `Alokasi Anggaran & Kebijakan` → `Simulasi Kuartal (514 Daerah)` → `Evaluasi & Warisan`
 
 ## Rilis Terbaru & Tautan Unduhan (v1.0.2)
 
@@ -146,6 +153,12 @@ Seluruh data awal dan referensi geografis dikelola dengan prinsip **immutabilita
 ## Cara Bermain & Kontrol
 
 Panduan lengkap bergambar tersedia pada berkas **[Panduan_Bermain_NUSANTARA.pdf](./Panduan_Bermain_NUSANTARA.pdf)**.
+
+1. **Mulai Mandat:** Buka game, klik **MULAI PEMERINTAHAN BARU** (atau **LANJUTKAN** untuk memuat simpanan terakhir).
+2. **Eksplorasi Peta:** Klik provinsi atau kabupaten/kota pada peta 3D/2D Nusantara untuk membaca kondisi ekonomi, risiko bencana, dan sentimen daerah.
+3. **Tangani Kasus:** Setiap kuartal akan muncul kasus nasional atau daerah. Pelajari opsi yang tersedia, perhatikan dampaknya, lalu klik **Tetapkan Keputusan**.
+4. **Atur Kebijakan & Anggaran:** Gunakan panel **Kebijakan (`P`)** dan **Anggaran (`B`)** untuk menjaga stabilitas fiskal dan melindungi wilayah rawan.
+5. **Lanjut Kuartal (`Spasi`):** Jalankan simulasi 3 bulan sekaligus untuk seluruh 514 daerah dan pantau hasilnya di **Laporan Kuartal** hingga akhir tahun ke-5 (**Rapor Warisan**).
 
 - **Geser Peta:** Seret Klik Kiri / `WASD` / Tombol Panah / Usap 1 jari (Mobile)
 - **Zoom & Reset:** Scroll Mouse / Cubit (*Pinch*) / `+` & `−` / `Home` (Seluruh Indonesia)
